@@ -1,0 +1,4 @@
+# GitHub language bar: the site is a Next.js app.
+# HTML views are templates filled by lib/template.js, and app.css is compiled Tailwind output.
+views/** linguist-vendored=true
+public/css/app.css linguist-generated=true
